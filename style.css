@@ -20,3 +20,11 @@ a{
 .item{
     margin: 10px;
 }
+
+.highlight{
+    background-color: yellow;
+}
+
+.bold{
+    font-weight: 800;
+}
